@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Antonio Marcos — Software Engineer & AI Developer</title>
+  <meta name="description"
+    content="Portfolio of Antonio Marcos — Founding AI Engineer specializing in Python, JavaScript, Django, FastAPI, React, and AI/ML technologies. Building intelligent systems that drive real business impact.">
+  <meta name="keywords"
+    content="Antonio Marcos, Software Engineer, AI Engineer, Python, JavaScript, Django, React, Portfolio">
+  <meta name="author" content="Antonio Marcos">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Antonio Marcos — Software Engineer & AI Developer">
+  <meta property="og:description"
+    content="Founding AI Engineer building intelligent systems that drive real business impact.">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon -->
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+  <!-- ============ NAVIGATION ============ -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="nav-logo">
+        <span class="logo-accent">&lt;</span>AM<span class="logo-accent">/&gt;</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#tech">Tech Stack</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="nav-right">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <i data-lucide="moon" class="icon-moon" style="width:18px;height:18px"></i>
+          <i data-lucide="sun" class="icon-sun" style="width:18px;height:18px"></i>
+        </button>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="container">
+      <div class="hero-content">
+        <p class="hero-greeting">Hello, I'm</p>
+        <h1 class="hero-name">
+          Antonio<br><span class="highlight">Marcos</span>
+        </h1>
+        <p class="hero-title">
+          <span id="typingText"></span><span class="typing-cursor"></span>
+        </p>
+        <p class="hero-desc">
+          Founding AI Engineer building intelligent systems that reduce costs,
+          accelerate performance, and drive real business impact. Passionate about
+          the intersection of AI and scalable software.
+        </p>
+        <div class="hero-cta">
+          <a href="#contact" class="btn btn-primary">
+            <i data-lucide="send" style="width:16px;height:16px"></i>
+            Get in Touch
+          </a>
+          <a href="https://github.com/anton1om4rcos" target="_blank" rel="noopener" class="btn btn-outline">
+            <i data-lucide="github" style="width:16px;height:16px"></i>
+            GitHub
+          </a>
+        </div>
+        <div class="hero-social">
+          <a href="https://www.linkedin.com/in/antoniomarcoscj/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <i data-lucide="linkedin" style="width:20px;height:20px"></i>
+          </a>
+          <a href="https://github.com/anton1om4rcos" target="_blank" rel="noopener" aria-label="GitHub">
+            <i data-lucide="github" style="width:20px;height:20px"></i>
+          </a>
+          <a href="mailto:antoniomarcosjswe@gmail.com" aria-label="Email">
+            <i data-lucide="mail" style="width:20px;height:20px"></i>
+          </a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="hero-image-wrapper">
+          <img src="assets/profile.png" alt="Antonio Marcos — Hand-drawn portrait illustration" width="380"
+            height="380">
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>scroll</span>
+      <i data-lucide="chevron-down" style="width:16px;height:16px"></i>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="reveal">
+        <p class="section-label">About Me</p>
+        <h2 class="section-title">Building software that matters.</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I'm a <strong>Software Engineer</strong> based in Brazil, currently working as a
+            <strong>Founding AI Engineer at Venda.ai</strong>, where I build RAG embedding pipelines
+            and AI-powered sales platforms that serve multiple retail clients.
+          </p>
+          <p>
+            With <strong>4+ years of experience</strong> across healthcare, education,
+            and AI startups, I specialize in designing systems that measurably improve
+            performance — from cutting generation costs by 67% to reducing manual processing
+            time by 75%.
+          </p>
+          <p>
+            I thrive at the intersection of <strong>AI/ML and backend engineering</strong>,
+            building everything from RAG pipelines and real-time voice streaming apps to
+            automated eligibility verification systems.
+          </p>
+
+          <!-- Languages -->
+          <div class="languages-row">
+            <div class="lang-badge">
+              <span class="flag">🇧🇷</span>
+              Portuguese <span class="lang-level">— Native</span>
+            </div>
+            <div class="lang-badge">
+              <span class="flag">🇺🇸</span>
+              English <span class="lang-level">— Advanced</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-stats reveal">
+          <div class="stat-card">
+            <div class="stat-number">4+</div>
+            <div class="stat-label">Years Experience</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">15+</div>
+            <div class="stat-label">Technologies</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">67%</div>
+            <div class="stat-label">Cost Reduction</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">5+</div>
+            <div class="stat-label">Companies</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE ============ -->
+  <section class="section" id="experience" style="background: var(--bg-surface);">
+    <div class="container">
+      <div class="reveal">
+        <p class="section-label">Experience</p>
+        <h2 class="section-title">Where I've worked.</h2>
+        <p class="section-desc">
+          A track record of building high-impact software across AI, healthcare, and education.
+        </p>
+      </div>
+
+      <div class="timeline">
+        <!-- Venda.ai -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-header">
+            <div>
+              <div class="timeline-role">Founding AI Engineer</div>
+              <div class="timeline-company">Venda.ai</div>
+            </div>
+            <span class="timeline-date">Jul 2025 — Present</span>
+          </div>
+          <div class="timeline-desc">
+            <ul>
+              <li>Optimized a RAG embedding pipeline that reduced generation costs by 67% and accelerated backend
+                response times, leveraging advanced semantic filtering to significantly improve intent-based customer
+                search accuracy.</li>
+              <li>Led end-to-end technical onboarding of multiple retail clients onto the AI sales platform, customizing
+                agent prompts, tool configurations, and delivery flows to match each client's business rules and product
+                catalog.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Telavita -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-header">
+            <div>
+              <div class="timeline-role">Software Engineer</div>
+              <div class="timeline-company">Telavita</div>
+            </div>
+            <span class="timeline-date">May 2024 — Jul 2025</span>
+          </div>
+          <div class="timeline-desc">
+            <ul>
+              <li>Developed an automated eligibility verification integration, reducing manual processing time by 75%
+                and saving the internal team over 30 hours per week.</li>
+              <li>Optimized and refactored asynchronous backend pipelines (Django/Celery) across three core healthcare
+                microservices, improving test automation and system maintainability.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Educat -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-header">
+            <div>
+              <div class="timeline-role">Software Engineer</div>
+              <div class="timeline-company">Educat</div>
+            </div>
+            <span class="timeline-date">May 2023 — Mar 2024</span>
+          </div>
+          <div class="timeline-desc">
+            <ul>
+              <li>Developed an AI-powered microservice for automated exam and educational material generation, reducing
+                manual content creation time for teachers across schools throughout Brazil.</li>
+              <li>Eliminated critical database bottlenecks during peak hours by decomposing a heavy login endpoint into
+                lean, context-aware API calls with role-based access control, resulting in 90% faster authentication.
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Self-employed -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-header">
+            <div>
+              <div class="timeline-role">Software Engineer</div>
+              <div class="timeline-company">Self-employed</div>
+            </div>
+            <span class="timeline-date">Dec 2021 — Present</span>
+          </div>
+          <div class="timeline-desc">
+            <ul>
+              <li>Built a music event aggregation platform as a founding engineer, designing an AI-powered social
+                extraction pipeline that automated local event discovery.</li>
+              <li>Developed an AI-powered medical training application where students practice patient consultation
+                through real-time voice streaming conversations with an AI-simulated patient.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TECH STACK ============ -->
+  <section class="section" id="tech">
+    <div class="container">
+      <div class="reveal">
+        <p class="section-label">Tech Stack</p>
+        <h2 class="section-title">Tools I work with.</h2>
+        <p class="section-desc">
+          Technologies and frameworks I use to bring ideas to life.
+        </p>
+      </div>
+
+      <div class="tech-categories">
+        <!-- Languages -->
+        <div class="tech-category reveal">
+          <h3>Languages</h3>
+          <div class="tech-grid">
+            <span class="tech-badge"><span class="tech-icon">🐍</span> Python</span>
+            <span class="tech-badge"><span class="tech-icon">⚡</span> JavaScript</span>
+            <span class="tech-badge"><span class="tech-icon">🔷</span> TypeScript</span>
+          </div>
+        </div>
+
+        <!-- Frameworks & Libraries -->
+        <div class="tech-category reveal">
+          <h3>Frameworks & Libraries</h3>
+          <div class="tech-grid">
+            <span class="tech-badge"><span class="tech-icon">🎯</span> Django</span>
+            <span class="tech-badge"><span class="tech-icon">⚡</span> FastAPI</span>
+            <span class="tech-badge"><span class="tech-icon">🧪</span> Flask</span>
+            <span class="tech-badge"><span class="tech-icon">🔄</span> Celery</span>
+            <span class="tech-badge"><span class="tech-icon">🟢</span> Node.js</span>
+            <span class="tech-badge"><span class="tech-icon">🚂</span> Express</span>
+            <span class="tech-badge"><span class="tech-icon">⚛️</span> React</span>
+            <span class="tech-badge"><span class="tech-icon">📱</span> React Native</span>
+            <span class="tech-badge"><span class="tech-icon">📱</span> Expo</span>
+            <span class="tech-badge"><span class="tech-icon">🗄️</span> Sequelize</span>
+          </div>
+        </div>
+
+        <!-- AI / ML -->
+        <div class="tech-category reveal">
+          <h3>AI & Machine Learning</h3>
+          <div class="tech-grid">
+            <span class="tech-badge"><span class="tech-icon">🦜</span> Langchain</span>
+            <span class="tech-badge"><span class="tech-icon">📊</span> Langgraph</span>
+            <span class="tech-badge"><span class="tech-icon">🔍</span> RAG</span>
+          </div>
+        </div>
+
+        <!-- Databases -->
+        <div class="tech-category reveal">
+          <h3>Databases</h3>
+          <div class="tech-grid">
+            <span class="tech-badge"><span class="tech-icon">🐘</span> PostgreSQL</span>
+            <span class="tech-badge"><span class="tech-icon">🍃</span> MongoDB</span>
+            <span class="tech-badge"><span class="tech-icon">🗄️</span> SQL Server</span>
+            <span class="tech-badge"><span class="tech-icon">🐬</span> MySQL</span>
+          </div>
+        </div>
+
+        <!-- DevOps & Cloud -->
+        <div class="tech-category reveal">
+          <h3>DevOps & Cloud</h3>
+          <div class="tech-grid">
+            <span class="tech-badge"><span class="tech-icon">🐳</span> Docker</span>
+            <span class="tech-badge"><span class="tech-icon">☁️</span> AWS</span>
+            <span class="tech-badge"><span class="tech-icon">🔵</span> Azure</span>
+            <span class="tech-badge"><span class="tech-icon">📦</span> Git</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section class="section" id="projects" style="background: var(--bg-surface);">
+    <div class="container">
+      <div class="reveal">
+        <p class="section-label">Projects</p>
+        <h2 class="section-title">What I've built.</h2>
+        <p class="section-desc">
+          A selection of projects that showcase my problem-solving approach and technical depth.
+        </p>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1: AI Sales Platform -->
+        <div class="project-card reveal">
+          <div class="project-header">
+            <div class="project-icon">
+              <i data-lucide="bot" style="width:24px;height:24px"></i>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/anton1om4rcos" target="_blank" rel="noopener" aria-label="GitHub">
+                <i data-lucide="github" style="width:20px;height:20px"></i>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">AI Sales Platform (RAG)</h3>
+          <p class="project-desc">
+            Built a RAG embedding pipeline for an AI-powered sales platform serving multiple retail clients.
+            Reduced generation costs by 67% with advanced semantic filtering and custom agent prompts.
+          </p>
+          <div class="project-tags">
+            <span class="project-tag">Python</span>
+            <span class="project-tag">Langchain</span>
+            <span class="project-tag">RAG</span>
+            <span class="project-tag">FastAPI</span>
+          </div>
+        </div>
+
+        <!-- Project 2: Medical Training AI -->
+        <div class="project-card reveal">
+          <div class="project-header">
+            <div class="project-icon">
+              <i data-lucide="heart-pulse" style="width:24px;height:24px"></i>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/anton1om4rcos" target="_blank" rel="noopener" aria-label="GitHub">
+                <i data-lucide="github" style="width:20px;height:20px"></i>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">AI Medical Training</h3>
+          <p class="project-desc">
+            An AI-powered application where medical students practice patient consultation through
+            real-time voice streaming conversations with an AI-simulated patient.
+          </p>
+          <div class="project-tags">
+            <span class="project-tag">Python</span>
+            <span class="project-tag">AI/ML</span>
+            <span class="project-tag">Voice Streaming</span>
+            <span class="project-tag">WebSockets</span>
+          </div>
+        </div>
+
+        <!-- Project 3: Healthcare Microservices -->
+        <div class="project-card reveal">
+          <div class="project-header">
+            <div class="project-icon">
+              <i data-lucide="activity" style="width:24px;height:24px"></i>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/anton1om4rcos" target="_blank" rel="noopener" aria-label="GitHub">
+                <i data-lucide="github" style="width:20px;height:20px"></i>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Healthcare Platform</h3>
+          <p class="project-desc">
+            Automated eligibility verification system that reduced manual processing by 75%.
+            Refactored async Django/Celery pipelines across three core microservices.
+          </p>
+          <div class="project-tags">
+            <span class="project-tag">Django</span>
+            <span class="project-tag">Celery</span>
+            <span class="project-tag">PostgreSQL</span>
+            <span class="project-tag">Microservices</span>
+          </div>
+        </div>
+
+        <!-- Project 4: Music Event Aggregation -->
+        <div class="project-card reveal">
+          <div class="project-header">
+            <div class="project-icon">
+              <i data-lucide="music" style="width:24px;height:24px"></i>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/anton1om4rcos" target="_blank" rel="noopener" aria-label="GitHub">
+                <i data-lucide="github" style="width:20px;height:20px"></i>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Event Discovery Platform</h3>
+          <p class="project-desc">
+            A music event aggregation platform with an AI-powered social extraction pipeline
+            that automates local event discovery from social media sources.
+          </p>
+          <div class="project-tags">
+            <span class="project-tag">Node.js</span>
+            <span class="project-tag">React</span>
+            <span class="project-tag">AI/NLP</span>
+            <span class="project-tag">MongoDB</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EDUCATION ============ -->
+  <section class="section" id="education">
+    <div class="container">
+      <div class="reveal">
+        <p class="section-label">Education</p>
+        <h2 class="section-title">Where I've learned.</h2>
+      </div>
+
+      <div class="education-grid">
+        <!-- Uninter -->
+        <div class="education-card reveal">
+          <div class="education-icon">
+            <i data-lucide="graduation-cap" style="width:22px;height:22px"></i>
+          </div>
+          <div class="education-degree">Bachelor of Software Engineering</div>
+          <div class="education-school">Uninter</div>
+          <div class="education-date">May 2023 — May 2027</div>
+          <p class="education-desc">
+            Comprehensive program covering software development, agile methodologies, databases, testing,
+            cybersecurity, and cloud computing with partners like CISCO, Amazon, and Google.
+          </p>
+        </div>
+
+        <!-- Santander Coders -->
+        <div class="education-card reveal">
+          <div class="education-icon">
+            <i data-lucide="code-2" style="width:22px;height:22px"></i>
+          </div>
+          <div class="education-degree">Back-End Track</div>
+          <div class="education-school">Santander Coders</div>
+          <div class="education-date">Jul 2023 — Nov 2023</div>
+          <p class="education-desc">
+            Selected among 50,000 applicants for a 5-month scholarship program. Training in OOP,
+            back-end web development, and automated testing.
+          </p>
+        </div>
+
+        <!-- Trybe -->
+        <div class="education-card reveal">
+          <div class="education-icon">
+            <i data-lucide="laptop" style="width:22px;height:22px"></i>
+          </div>
+          <div class="education-degree">Full Stack Web Development</div>
+          <div class="education-school">Trybe</div>
+          <div class="education-date">Apr 2022 — May 2023</div>
+          <p class="education-desc">
+            1,500+ hours of training covering web fundamentals, front-end, back-end,
+            computer science, agile methodologies, and soft skills.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="reveal">
+        <p class="section-label">Contact</p>
+        <h2 class="section-title">Let's work together.</h2>
+        <p class="section-desc">
+          Have a project in mind or just want to chat? I'd love to hear from you.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="contact-item">
+            <div class="contact-item-icon">
+              <i data-lucide="mail" style="width:22px;height:22px"></i>
+            </div>
+            <div class="contact-item-text">
+              <span class="contact-item-label">Email</span>
+              <span class="contact-item-value">
+                <a href="mailto:antoniomarcosjswe@gmail.com">antoniojswe@gmail.com</a>
+              </span>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item-icon">
+              <i data-lucide="phone" style="width:22px;height:22px"></i>
+            </div>
+            <div class="contact-item-text">
+              <span class="contact-item-label">Phone</span>
+              <span class="contact-item-value">+55 (31) 99692-8941</span>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item-icon">
+              <i data-lucide="linkedin" style="width:22px;height:22px"></i>
+            </div>
+            <div class="contact-item-text">
+              <span class="contact-item-label">LinkedIn</span>
+              <span class="contact-item-value">
+                <a href="https://www.linkedin.com/in/antoniomarcoscj/" target="_blank" rel="noopener">
+                  antoniomarcoscj
+                </a>
+              </span>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item-icon">
+              <i data-lucide="github" style="width:22px;height:22px"></i>
+            </div>
+            <div class="contact-item-text">
+              <span class="contact-item-label">GitHub</span>
+              <span class="contact-item-value">
+                <a href="https://github.com/anton1om4rcos" target="_blank" rel="noopener">
+                  anton1om4rcos
+                </a>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" onsubmit="handleSubmit(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Project discussion">
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-submit">
+            <i data-lucide="send" style="width:16px;height:16px"></i>
+            Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-text">
+        © 2025 Antonio Marcos. Built with <span class="accent-text">♥</span> and monospace fonts.
+      </p>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/antoniomarcoscj/" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <i data-lucide="linkedin" style="width:18px;height:18px"></i>
+        </a>
+        <a href="https://github.com/anton1om4rcos" target="_blank" rel="noopener" aria-label="GitHub">
+          <i data-lucide="github" style="width:18px;height:18px"></i>
+        </a>
+        <a href="mailto:antoniomarcosjswe@gmail.com" aria-label="Email">
+          <i data-lucide="mail" style="width:18px;height:18px"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
