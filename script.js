@@ -4,7 +4,7 @@
    ============================================ */
 
 // Apply saved theme BEFORE DOMContentLoaded to avoid flash
-(function() {
+(function () {
   const saved = localStorage.getItem('theme');
   const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
   if (saved === 'dark' || (!saved && prefersDark)) {
@@ -202,7 +202,7 @@ function handleSubmit(e) {
   const message = form.querySelector('#message').value;
 
   // Open mailto with form data
-  const mailtoLink = `mailto:antoniomarcosjswe@gmail.com?subject=${encodeURIComponent(subject || 'Portfolio Contact')}&body=${encodeURIComponent(
+  const mailtoLink = `mailto:antoniojswe@gmail.com?subject=${encodeURIComponent(subject || 'Portfolio Contact')}&body=${encodeURIComponent(
     `Name: ${name}\nEmail: ${email}\n\n${message}`
   )}`;
 
@@ -228,7 +228,7 @@ function handleSubmit(e) {
 
 /* ---------- Smooth Scroll for Nav Links ---------- */
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-  anchor.addEventListener('click', function(e) {
+  anchor.addEventListener('click', function (e) {
     e.preventDefault();
     const target = document.querySelector(this.getAttribute('href'));
     if (target) {
