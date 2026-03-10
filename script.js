@@ -148,19 +148,54 @@ function initMobileNav() {
 
   if (!toggle || !links) return;
 
+  function closeMenu() {
+    toggle.classList.remove('active');
+    links.classList.remove('active');
+    document.body.classList.remove('nav-open');
+    document.body.style.overflow = '';
+  }
+
+  function openMenu() {
+    toggle.classList.add('active');
+    links.classList.add('active');
+    document.body.classList.add('nav-open');
+    document.body.style.overflow = 'hidden';
+  }
+
   toggle.addEventListener('click', () => {
-    toggle.classList.toggle('active');
-    links.classList.toggle('active');
-    document.body.style.overflow = links.classList.contains('active') ? 'hidden' : '';
+    if (links.classList.contains('active')) {
+      closeMenu();
+    } else {
+      openMenu();
+    }
   });
 
-  // Close menu when a link is clicked
+  // Close menu when a link is clicked, then scroll after animation
   links.querySelectorAll('a').forEach(link => {
-    link.addEventListener('click', () => {
-      toggle.classList.remove('active');
-      links.classList.remove('active');
-      document.body.style.overflow = '';
+    link.addEventListener('click', (e) => {
+      e.preventDefault();
+      const href = link.getAttribute('href');
+      closeMenu();
+
+      // Wait for the close animation to finish before scrolling
+      setTimeout(() => {
+        if (href === '#') {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        } else {
+          const target = document.querySelector(href);
+          if (target) {
+            target.scrollIntoView({ behavior: 'smooth' });
+          }
+        }
+      }, 350);
     });
+  });
+
+  // Close menu on Escape key
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && links.classList.contains('active')) {
+      closeMenu();
+    }
   });
 }
 
